@@ -1,0 +1,694 @@
+body {
+    background-color: white;
+    font-family: "Poppins", sans-serif;
+    color: #404040;
+}
+
+@media (min-width: 1025px) {
+    .container-fluid {
+        margin-left: 120px !important;
+        margin-right: 120px !important;
+    }
+}
+
+/* Mobile & Tablet */
+@media (max-width: 1024px) {
+    .container-fluid.nav-mobile {
+        display: flex;
+        justify-content: space-between; 
+        align-items: center; 
+        padding: 0 16px; 
+    }
+    .navbar-brand img {
+        max-width: 180px; 
+        height: auto;
+    }
+    .navbar-toggler {
+        padding: 4px;
+        margin: 0;
+    }
+}
+
+.navbar {
+    background-color: #ffffff !important;
+    height: auto; 
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+    color: #404040 !important;
+}
+
+.container-fluid {
+    margin-right: 120px !important;
+    margin-left: 120px !important;
+}
+
+/* Logo */
+.navbar-brand {
+    margin-right: 264px !important; 
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+/* Menu */
+.navbar-nav {
+    display: flex;
+    align-items: center; /* bikin teks menu vertikal tengah */
+}
+
+.navbar-nav .nav-item {
+    margin-right: 36px;
+}
+
+.navbar-nav .nav-link {
+    padding: 0; /* hapus padding atas bawah */
+}
+
+.carousel-item {
+  position: relative;
+  padding-top: 60px;
+}
+
+.carousel-item::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5); /* hitam, opacity 50% */
+  pointer-events: none; /* biar klik ke gambar tetap jalan */
+}
+
+.carousel-item img {
+  width: 1367px;
+  height: 570px;
+  object-fit: cover;
+  display: block;
+}
+
+
+
+.info {
+    background-color: #404040;
+    padding: 24px 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 44px; /* jarak antar item */
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+
+.imge {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* jarak antara icon dan teks */
+}
+
+.imge img {
+    width: 52px;
+    height: 52px;
+}
+
+.imge .text {
+    display: flex;
+    flex-direction: column; /* angka di atas, label di bawah */
+    line-height: 1.2;
+}
+
+.imge h4 {
+    font-size: 28px; /* ukuran font angka */
+    font-weight: 400; /* tipis */
+    margin: 0;
+}
+
+.imge p {
+    font-size: 18px; /* ukuran label */
+    margin: 0;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .info {
+        flex-direction: column; /* ubah jadi vertikal */
+        gap: 20px; /* jarak antar item di mobile */
+        padding: 24px; /* padding biar nggak kepotong */
+    }
+
+    .imge {
+        justify-content: center; /* icon + teks tetap di tengah */
+    }
+}
+
+.fasilkom-section {
+    display: flex;
+    align-items: center;
+    gap: auto;
+    font-family: "Poppins", sans-serif;
+    padding-right: 120px;
+    padding-left: 120px;
+    color: #404040;
+}
+
+.image-container {
+    position: relative;
+    flex: 1;
+}
+
+.main-image {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.icon-overlay {
+    position: absolute;
+    bottom: 80px;
+    left: -20px;
+    background-color: #3f3f3f;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.icon-overlay img {
+    width: 40px;
+    height: 40px;
+}
+
+.label-group {
+    display: flex;
+    gap: 8px;
+    position: absolute;
+    bottom: -20px;
+    left: 20px;
+}
+
+.label-grey {
+    background-color: #e0e0e0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.label-yellow {
+    background-color: #f7d774;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.text-container {
+    flex: 1;
+}
+
+.text-container h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.text-container p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .fasilkom-section {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .label-group {
+        position: static;
+        justify-content: center;
+        margin-top: 12px;
+    }
+
+    .icon-overlay {
+        left: 10px;
+        bottom: 60px;
+    }
+}
+
+.fasilkom-section {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 40px 80px;
+    font-family: "Poppins", sans-serif;
+    color: #404040;
+}
+
+.image-container {
+    position: relative;
+    flex: 1;
+}
+
+.main-image {
+    width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+.icon-overlay {
+    position: absolute;
+    bottom: 85px;
+    left: -20px;
+    background-color: #3f3f3f;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon-overlay img {
+    width: 36px;
+    height: 36px;
+}
+
+.label-group {
+    display: flex;
+    gap: 8px;
+    position: absolute;
+    bottom: -20px;
+    left: 20px;
+}
+
+.label-grey {
+    background-color: #e0e0e0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #333;
+}
+
+.label-yellow {
+    background-color: #ffeb99;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: #333;
+}
+
+.text-container {
+    flex: 1;
+}
+
+.text-container h2 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.text-container p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .fasilkom-section {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .image-container {
+        width: 100%;
+    }
+
+    .label-group {
+        position: static;
+        justify-content: center;
+        margin-top: 12px;
+    }
+
+    .icon-overlay {
+        left: 10px;
+        bottom: 60px;
+    }
+
+    .text-container h2 {
+        font-size: 26px;
+    }
+}
+
+.berita-section {
+    font-family: "Poppins", sans-serif;
+    padding-right: 120px !important;
+    padding-left: 120px !important;
+    color: #404040 !important;
+  }
+
+  .card-body {
+    color: #404040 !important;
+  }
+
+  .card-title {
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    margin-bottom: 8px  !important;
+    color: #404040  !important;
+  }
+
+  .berita-section h4 {
+    font-weight: 600;
+  }
+
+  .berita-section .lainnya-link {
+    font-weight: 500;
+    color: #b0b0b0;
+    text-decoration: none;
+  }
+
+  .berita-section .lainnya-link:hover {
+    text-decoration: underline;
+  }
+
+  .berita-section .card-title {
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+
+  .berita-section small {
+    font-size: 12px;
+    font-weight: 400;
+  }
+
+   @media (max-width: 576px) {
+    .berita-section h4 {
+      font-size: 18px;
+    }
+    .berita-section .card-title {
+      font-size: 14px;
+    }
+    .berita-section small {
+      font-size: 11px;
+    }
+  }
+
+   .akademik-section {
+        text-align: center;
+        padding: 40px 20px;
+        color: #404040;
+    }
+
+    .akademik-section h2 {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #404040;
+    }
+
+    .akademik-section p {
+        font-size: 1rem;
+        color: #555;
+        margin-bottom: 30px;
+    }
+
+    .card-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .card {
+        width: 350px; /* sama kayak card berita */
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        border: 1px solid #eaeaea;
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .card-content {
+        padding: 16px;
+        color: #404040;
+    }
+
+    .card-content h3 {
+        font-size: 1.1rem;
+        font-weight: 700;
+        margin-bottom: 8px;
+        color: #404040;
+    }
+
+    .card-content p {
+        font-size: 0.9rem;
+        color: #404040;
+        line-height: 1.4;
+    }
+
+    .button-container {
+        margin-top: 30px;
+        display: flex;
+        gap: 56px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .btn-primary {
+    background-color: #404040;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    width: 315px; 
+    height: 55px;
+    font-size: 18px;
+    text-align: center;
+    line-height: 55px; /* ini bikin teks pas di tengah vertikal */
+}
+
+    .btn-outline {
+        width: 315px;
+        height: 55px;
+        border: 2px solid #404040;
+        color: #404040;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 18px;
+        text-align: center;
+        line-height: 55px;
+    }
+
+
+    /* Responsif untuk mobile */
+    @media (max-width: 768px) {
+        .card {
+            width: 100%;
+            max-width: 400px;
+        }
+    }
+
+.alumni-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px 120px; /* margin kiri-kanan container */
+    justify-content: center;
+}
+
+.alumni-card {
+    position: relative; /* supaya icon quote bisa absolute di dalam card */
+    background: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    flex: 1 1 calc(50% - 20px);
+    width: 551px;
+    border: 1px solid var(--Foundation-line, #DDE5E9);
+}
+
+.alumni-photo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.alumni-header h3 {
+    color: var(--text, #404040);
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    padding-top: 8px;
+}
+
+.quote-icon {
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    right: 20px;
+    top: 20px; /* pojok kanan atas card */
+}
+
+.alumni-card p {
+    color: var(--text, #404040);
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.alumni-header {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.alumni-judull {
+    padding-right: 120px;
+    padding-left: 120px;
+}
+
+.alumni-title {
+    font-family: "Poppins", sans-serif;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.alumni-subtitle {
+    color: var(--Gray-500, #6D737A);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.image-container {
+    width: auto;
+    height: auto;
+    display: flex;
+    gap: 9px;
+}
+
+@media (max-width: 1024px) {
+    .alumni-container {
+        margin: 20px 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .alumni-container {
+        margin: 20px;
+    }
+    .alumni-card {
+        flex: 1 1 100%;
+    }
+    .alumni-header h3 {
+        font-size: 20px;
+    }
+    .alumni-card p {
+        font-size: 14px;
+    }
+}
+
+.footer {
+  background-color: #404040;
+  color: white;
+  padding: 40px 120px;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-left h2 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.footer-left p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.social-icons a img {
+  width: 32px;
+  height: 32px;
+  margin-right: 10px;
+}
+
+.footer-middle h3,
+.footer-right h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.footer-middle ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-middle ul li {
+  margin-bottom: 8px;
+}
+
+.footer-middle ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+.footer-right form {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-right input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.footer-right button {
+  background-color: #BFBFBF;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+  .footer {
+    padding: 20px;
+  }
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .social-icons {
+    justify-content: center;
+    display: flex;
+  }
+}
